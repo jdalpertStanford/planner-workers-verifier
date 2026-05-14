@@ -1,0 +1,10 @@
+[
+  { "id": "e-001", "amount": 12.5, "category": "food", "date": "2026-04-18", "note": "lunch at the deli" },
+  { "id": "e-002", "amount": 48.0, "category": "transport", "date": "2026-04-19", "note": "weekly transit pass" },
+  { "id": "e-003", "amount": 89.95, "category": "utilities", "date": "2026-04-20", "note": "internet bill" },
+  { "id": "e-004", "amount": 6.25, "category": "food", "date": "2026-04-21", "note": "coffee" },
+  { "id": "e-005", "amount": 220.0, "category": "rent", "date": "2026-05-01", "note": "storage unit" },
+  { "id": "e-006", "amount": 31.4, "category": "entertainment", "date": "2026-05-02", "note": "movie + popcorn" },
+  { "id": "e-007", "amount": 14.0, "category": "food", "date": "2026-05-03", "note": "groceries snack run" },
+  { "id": "e-008", "amount": 72.8, "category": "utilities", "date": "2026-05-05", "note": "electricity" }
+]
